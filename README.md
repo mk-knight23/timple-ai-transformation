@@ -1,3 +1,5 @@
+![timple-ai-transformation — project banner](assets/banner.svg)
+
 # Timple.ai Enterprise Transformation Engine
 
 This repository contains the complete pitch, strategy, and functional UI prototypes for the Timple.ai Technical Co-Founder pitch. 
